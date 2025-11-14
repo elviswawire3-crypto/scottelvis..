@@ -1,0 +1,2 @@
+# scottelvis..
+computer science std.
